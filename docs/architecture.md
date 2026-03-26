@@ -63,7 +63,7 @@ The application uses Reddit's **application-only OAuth2** flow (client credentia
 3. A search request is sent to Reddit's search endpoint
 4. Reddit returns matching public posts
 5. Results are parsed, formatted, and displayed in the terminal
-6. Optionally, results can be output as JSON for further processing
+6. No data is persisted — results exist only during the CLI session
 
 ## Rate Limiting
 

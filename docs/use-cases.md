@@ -2,83 +2,74 @@
 
 ## Overview
 
-Reddit Discussion Monitor is designed for individuals, teams, and organizations who need to stay informed about public discussions happening on Reddit. Below are the primary use cases this tool supports.
+Reddit Discussion Monitor is a personal developer tool for exploring public Reddit discussions via the command line. Below are example scenarios where this tool is useful.
 
 ---
 
-## 1. Product Keyword Monitoring
+## 1. Exploring Developer Discussions by Keyword
 
-**Scenario**: A product team wants to know what people are saying about their product on Reddit.
+**Scenario**: A developer wants to see what public discussions exist around a specific technology or library.
 
 **How it works**:
-- Search for the product name or related keywords across relevant subreddits
-- Review public posts and comments mentioning the product
-- Identify recurring praise, complaints, or feature requests
+- Search for a keyword in a developer-focused subreddit
+- Review the titles, scores, and comment counts in the terminal
+- Click through to read full threads on Reddit
 
 **Example**:
 ```
-npm start -- --query "notion alternatives" --subreddit "productivity" --sort top
+npm start -- --query "typescript generics" --subreddit "typescript" --sort top
 ```
 
 ---
 
-## 2. User Feedback Aggregation
+## 2. Reviewing Recurring Technical Questions
 
-**Scenario**: A developer or product manager wants to collect user feedback from community discussions.
-
-**How it works**:
-- Search for threads discussing specific features or pain points
-- Export results for review in team meetings
-- Track feedback trends over time
-
----
-
-## 3. Recurring Question Discovery
-
-**Scenario**: A documentation writer or community manager wants to identify frequently asked questions.
+**Scenario**: A developer or technical writer wants to identify commonly asked questions in a learning community.
 
 **How it works**:
-- Search for common question patterns in support-related subreddits
-- Review the volume and engagement of similar questions
-- Use findings to improve documentation or FAQ pages
+- Search for question patterns in a selected subreddit
+- Review results to spot recurring topics
+- Use insights to improve personal notes or documentation
 
 **Example**:
 ```
-npm start -- --query "how to" --subreddit "learnprogramming" --sort new --limit 20
+npm start -- --query "how to" --subreddit "learnprogramming" --sort new --limit 15
 ```
 
 ---
 
-## 4. Community Trend Analysis
+## 3. Inspecting Subreddit Threads by Topic
 
-**Scenario**: A researcher or strategist wants to understand trending topics in a community.
+**Scenario**: A developer is researching a specific topic and wants to quickly find relevant public threads.
 
 **How it works**:
-- Monitor discussions in specific subreddits over time
-- Identify posts with high engagement (score, comments)
-- Spot emerging topics or shifts in community sentiment
+- Run a keyword search scoped to one or more subreddits
+- Scan results in the terminal
+- Manually open interesting threads in a browser for full reading
 
 ---
 
-## 5. Assisted Reply Preparation
+## 4. Preparing for Community Participation
 
-**Scenario**: A community manager needs to respond to public discussions but wants to prepare thoughtful replies.
+**Scenario**: A developer wants to understand ongoing public discussions before joining a conversation.
 
 **How it works**:
-- Search for relevant threads that mention the topic
-- Review the context and existing discussion
-- Prepare a draft reply externally before posting manually through Reddit
+- Search for recent threads on a topic
+- Read context and existing replies
+- Decide whether and how to contribute — all posting is done manually through Reddit
 
-**Important**: This tool does not post replies automatically. Any posting is done manually by the user through Reddit's interface.
+**Important**: This tool does not post, comment, or reply. Any participation is done manually by the user through Reddit's own interface.
 
 ---
 
-## Non-Use Cases
+## What This Tool Does NOT Do
 
 This tool is explicitly **not** designed for:
 
 - Automated posting, commenting, or replying
 - Vote manipulation or engagement farming
-- Mass data collection for AI training
-- Tracking or profiling individual Reddit users
+- Bulk data collection, archival, or redistribution
+- AI or machine learning model training
+- Tracking, profiling, or monitoring individual Reddit users
+- Continuous background monitoring or polling
 - Any form of spam or unsolicited outreach
